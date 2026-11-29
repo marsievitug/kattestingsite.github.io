@@ -47,7 +47,7 @@ function checkPassword() {
         message.textContent = "Password accepted!";
 
         // Replace this with your diary page URL
-        window.location.href = "https://sites.google.com/up.edu.ph/testttiufdioudsifd/home";
+        window.location.href = "https://sites.google.com/up.edu.ph/testttiufdioudsifd/diary";
 
     } else {
         message.textContent = "Incorrect password. Try again!";
